@@ -7,13 +7,13 @@ A small stdio [Model Context Protocol](https://modelcontextprotocol.io/) server 
 ## Install
 
 ```bash
-npx -y @withdataio/batchimageconverter-mcp
+npx -y @withdata/batchimageconverter-mcp
 ```
 
 Or install globally:
 
 ```bash
-npm install -g @withdataio/batchimageconverter-mcp
+npm install -g @withdata/batchimageconverter-mcp
 ```
 
 The wrapper needs Node.js 18 or newer. It finds the BatchImageConverter executable in this order:
@@ -38,7 +38,7 @@ Set `BATCHIMAGECONVERTER_TIMEOUT` in milliseconds or `s`/`m`/`h` form (e.g. `30m
   "mcpServers": {
     "batchimageconverter": {
       "command": "npx",
-      "args": ["-y", "@withdataio/batchimageconverter-mcp"],
+      "args": ["-y", "@withdata/batchimageconverter-mcp"],
       "env": {
         "BATCHIMAGECONVERTER_BIN": "C:\\Program Files\\Withdata\\BatchImageConverter\\BatchImageConverter.exe"
       }
@@ -56,7 +56,7 @@ If the app is on `PATH`, omit `env`.
   "mcpServers": {
     "batchimageconverter": {
       "command": "npx",
-      "args": ["-y", "@withdataio/batchimageconverter-mcp"]
+      "args": ["-y", "@withdata/batchimageconverter-mcp"]
     }
   }
 }
@@ -70,7 +70,7 @@ If the app is on `PATH`, omit `env`.
     "batchimageconverter": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@withdataio/batchimageconverter-mcp"]
+      "args": ["-y", "@withdata/batchimageconverter-mcp"]
     }
   }
 }

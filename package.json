@@ -1,5 +1,5 @@
 {
-  "name": "@withdataio/batchimageconverter-mcp",
+  "name": "@withdata/batchimageconverter-mcp",
   "version": "0.1.0",
   "description": "MCP server for Withdata BatchImageConverter: local batch image conversion, resize and compress via the installed CLI.",
   "type": "module",
