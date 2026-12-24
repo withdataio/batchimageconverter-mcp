@@ -31,5 +31,8 @@
     "compress",
     "heic",
     "raw"
-  ]
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }
