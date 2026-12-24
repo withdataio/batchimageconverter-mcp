@@ -1,0 +1,35 @@
+{
+  "name": "@withdataio/batchimageconverter-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Withdata BatchImageConverter: local batch image conversion, resize and compress via the installed CLI.",
+  "type": "module",
+  "bin": {
+    "batchimageconverter-mcp": "src/index.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/withdataio/batchimageconverter-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "batch-image-converter",
+    "image-converter",
+    "resize",
+    "compress",
+    "heic",
+    "raw"
+  ]
+}
