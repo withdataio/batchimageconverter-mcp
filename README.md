@@ -4,6 +4,8 @@ A small stdio [Model Context Protocol](https://modelcontextprotocol.io/) server 
 
 > **Requires Withdata BatchImageConverter** (free trial or a purchased licence). This npm package contains only the MCP wrapper; the application itself is commercial software from [withdata.com/batch-image-converter](https://www.withdata.com/batch-image-converter/).
 
+Official MCP Registry name: `io.github.withdataio/batchimageconverter-mcp` (`mcpName` in `package.json` must match `server.json`).
+
 ## Install
 
 ```bash
@@ -75,6 +77,10 @@ If the app is on `PATH`, omit `env`.
   }
 }
 ```
+
+### Other stdio MCP clients
+
+Use the stdio command `npx -y @withdata/batchimageconverter-mcp`. If the BatchImageConverter executable is not on `PATH`, add `BATCHIMAGECONVERTER_BIN=/absolute/path/to/BatchImageConverterCmd` (or the Windows `.exe` path) to the server environment.
 
 ## MCP tools
 

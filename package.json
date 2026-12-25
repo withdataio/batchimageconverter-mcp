@@ -1,6 +1,6 @@
 {
   "name": "@withdata/batchimageconverter-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for Withdata BatchImageConverter: local batch image conversion, resize and compress via the installed CLI.",
   "type": "module",
   "bin": {
@@ -25,14 +25,25 @@
   },
   "keywords": [
     "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "mcp-client",
+    "claude-desktop",
+    "cursor",
+    "cline",
+    "ai-agent",
     "batch-image-converter",
     "image-converter",
+    "image-processing",
     "resize",
     "compress",
     "heic",
-    "raw"
+    "raw",
+    "batch-conversion"
   ],
   "publishConfig": {
     "access": "public"
-  }
+  },
+  "mcpName": "io.github.withdataio/batchimageconverter-mcp",
+  "homepage": "https://www.withdata.com/batch-image-converter/"
 }

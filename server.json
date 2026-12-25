@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.withdataio/batchimageconverter-mcp",
+  "title": "BatchImageConverter MCP",
+  "description": "Local batch image conversion, resize and compression via the installed BatchImageConverter CLI.",
+  "repository": {
+    "url": "https://github.com/withdataio/batchimageconverter-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@withdata/batchimageconverter-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

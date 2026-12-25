@@ -9,7 +9,7 @@ import readline from 'node:readline';
 import { fileURLToPath } from 'node:url';
 
 const SERVER_NAME = 'BatchImageConverter MCP';
-const SERVER_VERSION = '0.1.0';
+const SERVER_VERSION = '0.1.1';
 const PROTOCOL_VERSION = '2024-11-05';
 
 export const WRITABLE_FORMATS = [
