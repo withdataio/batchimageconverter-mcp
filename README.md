@@ -6,6 +6,8 @@ A small stdio [Model Context Protocol](https://modelcontextprotocol.io/) server 
 
 Official MCP Registry name: `io.github.withdataio/batchimageconverter-mcp` (`mcpName` in `package.json` must match `server.json`).
 
+Listed on: [Glama MCP listing](https://glama.ai/mcp/servers/withdataio/batchimageconverter-mcp) · [Official MCP Registry](https://registry.modelcontextprotocol.io)
+
 ## Install
 
 ```bash
